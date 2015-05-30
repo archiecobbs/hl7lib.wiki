@@ -10,4 +10,4 @@ You can download older **csvprintf** releases here:
   * [hl7lib-javadocs-1.0.18.jar](https://s3.amazonaws.com/archie-public/hl7lib/hl7lib-javadocs-1.0.18.jar)
   * [hl7lib-sources-1.0.18.jar](https://s3.amazonaws.com/archie-public/hl7lib/hl7lib-sources-1.0.18.jar)
 
-Changes are noted [here](https://github.com/archiecobbs/hl7lib/blob/master/CHANGES).
+Changes are noted [here](https://github.com/archiecobbs/hl7lib/blob/master/CHANGES.txt).
